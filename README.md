@@ -32,6 +32,12 @@
   <a href="https://github.com/smartworldarafath/9-in-1-Cloud/pulls" title="Pull Requests Welcome!"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/badge-prs.svg"><img src="assets/readme/light/badge-prs.svg" alt="PRs Welcome" height="28"></picture></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/9-in-1-Cloud/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/9-in-1-Cloud/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/9-in-1-Cloud/"><img src="https://hits.sh/github.com/smartworldarafath/9-in-1-Cloud.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/9-in-1-Cloud/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/9-in-1-Cloud?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 </div>
 
 <h3 id="overview"><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/readme/dark/hm-overview.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/h-overview.svg"><source media="(max-width: 640px)" srcset="assets/readme/light/hm-overview.svg"><img src="assets/readme/light/h-overview.svg" alt="Executive Overview: Storage Pooling & Zero-Buffering Architecture" width="100%"></picture></h3>
@@ -331,8 +337,3 @@ Copyright © 2026 **[Arafath Rahman](https://github.com/smartworldarafath)** and
 <sub>Search terms: 9-in-1 Cloud, multi-cloud storage pooling, Google Drive aggregator, zero disk VPS proxy, S3 gateway, free cloud storage pooling, Material 3 Expressive, Docker cloud drive, Node.js stream upload.</sub>
 </div>
 
-<p align="center">
-  <a href="https://github.com/smartworldarafath/9-in-1-Cloud/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/9-in-1-Cloud/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/9-in-1-Cloud/"><img src="https://hits.sh/github.com/smartworldarafath/9-in-1-Cloud.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/9-in-1-Cloud/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/9-in-1-Cloud?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
